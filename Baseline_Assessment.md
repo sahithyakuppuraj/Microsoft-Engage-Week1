@@ -57,3 +57,19 @@ Create a GitHub repository and record baseline programming results.
 **Repository:** https://github.com/sahithyakuppuraj/Microsoft-Engage-Week1
 
 **Status:** Repository created and connected to the local project folder. Baseline assessment recorded.
+
+### 7. Baseline Assessment Results
+
+Assessment Type: Self-created Python Knowledge Test
+
+Total Questions: 10
+Correct Answers: 10
+Score: 10/10
+Percentage: 100%
+
+The assessment covered Python fundamentals,
+variables, data types, conditional statements,
+loops, logical thinking and Git basics.
+
+Note: This is an initial self-assessment and
+not an official certification or examination.
